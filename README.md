@@ -20,7 +20,7 @@ I don't want people blaming me for their server being deleted or something becau
 
 <br>
 
-[Nether Host](https://nether.host), where I host my private server, allows this, but as long as you are using a paid server:  
+For example [Nether Host](https://nether.host) allows this, but as long as you are using a paid server:  
 ![Screenshot of a Discord message from a nether host manager saying that it's fine to use this as long as you're doing it on a paid server](https://github.com/user-attachments/assets/f8bc5998-5d4f-49f6-a717-17a1503cd02a)
 
 If you've asked and can confirm that another host also allows using this, you can make an issue on this GitHub, so I can add it to the readme and people don't need to ask them about it again and again.
